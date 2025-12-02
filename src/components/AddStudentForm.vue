@@ -1,14 +1,23 @@
 <template>
   <form class="form" @submit.prevent="submitForm">
-    <!--
-      TASK:
-      1. Add two input fields:
-         - Name (text)
-         - Age (number)
-      2. Bind both inputs using v-model.
-      3. Add a submit button.
-      4. On submit, call submitForm() to emit 'add-student' with {name, age}.
-    -->
+    <input
+      v-model="name"
+      type="text"
+      placeholder="Name"
+      required
+    />
+
+    <input
+      v-model.number="age"
+      type="number"
+      min="0"
+      placeholder="Age"
+      required
+    />
+
+    <button type="submit">
+      Add Student
+    </button>
   </form>
 </template>
 

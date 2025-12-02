@@ -1,11 +1,19 @@
 <script setup>
-
-import Dashboard from './views/Dashboard.vue'
-
+import { RouterView } from 'vue-router'
 </script>
 
 <template>
-  <Dashboard />
+  <main class="page">
+    <RouterView />
+  </main>
 </template>
 
-<style scoped></style>
+<style scoped>
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 16px;
+}
+</style>

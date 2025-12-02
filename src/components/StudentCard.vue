@@ -1,10 +1,8 @@
 <template>
   <div class="card">
     <div class="info">
-      <!--
-        TASK:
-        1. Display student name and age via <p> tag.
-      -->
+      <p class="name">{{ student.name }}</p>
+      <p class="age">Age: {{ student.age }}</p>
     </div>
     <button @click="$emit('remove')" class="remove-btn">✖</button>
   </div>
@@ -29,6 +27,20 @@ defineProps({
 }
 .card:hover {
   transform: scale(1.02);
+}
+
+.info {
+  text-align: left;
+}
+
+.name {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.age {
+  color: #4b5563;
+  font-size: 14px;
 }
 
 .remove-btn {
